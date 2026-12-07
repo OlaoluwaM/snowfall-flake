@@ -2,7 +2,7 @@
   description = "Snowfall Flake";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     snowfall-lib = {
       # Current Snowfall Lib supports the Nixpkgs foldr and hostPlatform APIs.
